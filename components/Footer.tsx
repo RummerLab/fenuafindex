@@ -60,6 +60,12 @@ export default function Footer({ locale, dict }: { locale: Locale; dict: Diction
             >
               {dict.footer.submissionLink}
             </a>
+            <a
+              href={site.links.mediaKit}
+              className="mt-3 block text-sm text-(--ink-muted) transition-colors hover:text-foam"
+            >
+              {dict.footer.mediaKit}
+            </a>
           </div>
           <div>
             <h2 className="text-xs font-semibold uppercase tracking-[0.2em] text-shallow">

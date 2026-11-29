@@ -7,6 +7,7 @@ export const site = {
   links: {
     physioshark: "https://physioshark.org",
     rummerlab: "https://rummerlab.com",
+    mediaKit: "https://rummerlab.com/media-kit#fenua-findex",
     jcu: "https://www.jcu.edu.au",
     bestlife2030: "https://www.bestlife2030.org",
   },

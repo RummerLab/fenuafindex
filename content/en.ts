@@ -473,6 +473,7 @@ export const en = {
       "The IUCN BESTLIFE2030 programme (project FP-8040), co-funded by the European Union. A citizen-science initiative of the Physioshark program.",
     submissions: "Shark sightings:",
     submissionLink: "Online sighting form",
+    mediaKit: "Media kit & logos",
     languageTitle: "Language",
     rights: "Fenua FINdex. All rights reserved.",
     speciesNote: "Carcharhinus melanopterus — blacktip reef shark",
