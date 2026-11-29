@@ -18,6 +18,8 @@ All routes live under `/en` and `/fr` via `app/[locale]/`; content strings are t
 
 Sister sites: [rummerlab.com](https://rummerlab.com), [jodierummer.com](https://jodierummer.com), [physioshark.org](https://physioshark.org). Spell **RummerLab** with no space. All three link to fenuafindex.com in their footers; fenuafindex.com links back via `lib/site.ts` and the team/partners pages.
 
+Official logos (wordmark lockups, fin icon, app icon) are published in the RummerLab media kit at `https://rummerlab.com/media-kit#fenua-findex` (`site.links.mediaKit`), linked from the footer and `public/llms.txt`. If the fin mark or wordmark changes here, update the media kit in the rummerlab-website repo too.
+
 Physioshark fieldwork is on Mo'orea, French Polynesia, with [science4reefs](https://www.science4reefs-cnrs.com/). Do not describe current fieldwork as based at CRIOBE.
 
 Content rules: public-safe information only. No internal governance/MoU/data-sharing details, no precise nursery locations (aggregate or omit coordinates for sensitive sites), and AI photo-ID matches must always be described as human-validated, never presented as fact. The founding photo-ID catalogue covers 928 individually identified sharks (Lionnet et al., *Journal of Fish Biology*). Left and right dorsal-fin patterns differ per individual and must be tracked per side, not treated as interchangeable.

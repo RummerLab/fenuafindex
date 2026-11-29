@@ -479,6 +479,7 @@ export const fr: Dictionary = {
       "Le programme IUCN BESTLIFE2030 (projet FP-8040), cofinancé par l'Union européenne. Une initiative de sciences participatives du programme Physioshark.",
     submissions: "Observations de requins :",
     submissionLink: "Formulaire d’observation en ligne",
+    mediaKit: "Kit média et logos",
     languageTitle: "Langue",
     rights: "Fenua FINdex. Tous droits réservés.",
     speciesNote: "Carcharhinus melanopterus — requin à pointes noires",
